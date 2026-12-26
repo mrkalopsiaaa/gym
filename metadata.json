@@ -1,0 +1,6 @@
+{
+  "name": "GymFlow",
+  "description": "Gym operations and staff management console for managing front-desk employees, shift schedules, members, membership plans, and payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
